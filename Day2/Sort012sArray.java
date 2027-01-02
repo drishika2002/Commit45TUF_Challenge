@@ -1,5 +1,6 @@
+// The optimal solution is a variation of the popular Dutch National flag algorithm.
+
 class Solution {
-    // DNF flag
     public void sortColors(int[] nums) {
         int low = 0, mid = 0, high = nums.length-1;
         
